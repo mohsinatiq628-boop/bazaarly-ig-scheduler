@@ -1,0 +1,38 @@
+name: Publish Scheduled Instagram Reels
+
+on:
+  schedule:
+    - cron: '*/30 * * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Publish due Reels via Instagram Graph API
+        env:
+          IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
+          IG_USER_ID: ${{ secrets.IG_USER_ID }}
+          MAX_PER_RUN: '1'
+        run: python3 publish_due.py
+
+      - name: Commit updated queue.json
+        run: |
+          git config user.name "Bazaarly PK Bot"
+          git config user.email "bot@bazaarly-pk.vercel.app"
+          if ! git diff --quiet queue.json; then
+            git add queue.json
+            git commit -m "chore: update published Reels queue status"
+            git push
+          fi

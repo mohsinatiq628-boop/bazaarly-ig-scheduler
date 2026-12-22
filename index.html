@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Bazaarly PK — Instagram Reels Scheduler</title>
+  <style>
+    :root { --bg:#0b0f17; --card:#121826; --border:#1f2937; --text:#f3f4f6; --muted:#9ca3af; --accent:#f59e0b; --green:#10b981; --red:#ef4444; --blue:#3b82f6; }
+    * { box-sizing:border-box; margin:0; padding:0; font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif; }
+    body { background:var(--bg); color:var(--text); padding:20px 16px 48px; max-width:980px; margin:0 auto; }
+    header { display:flex; flex-wrap:wrap; justify-content:space-between; align-items:center; gap:12px; margin-bottom:20px; border-bottom:1px solid var(--border); padding-bottom:16px; }
+    h1 { font-size:1.35rem; font-weight:800; }
+    .sub { color:var(--muted); font-size:0.88rem; margin-top:4px; }
+    .stats { display:grid; grid-template-columns:repeat(auto-fit,minmax(150px,1fr)); gap:12px; margin-bottom:20px; }
+    .stat { background:var(--card); border:1px solid var(--border); border-radius:12px; padding:14px; }
+    .stat .label { color:var(--muted); font-size:0.78rem; text-transform:uppercase; }
+    .stat .val { font-size:1.6rem; font-weight:800; margin-top:4px; }
+    .grid { display:grid; grid-template-columns:repeat(auto-fill,minmax(280px,1fr)); gap:14px; }
+    .card { background:var(--card); border:1px solid var(--border); border-radius:14px; overflow:hidden; display:flex; flex-direction:column; }
+    .thumb { width:100%; aspect-ratio:9/12; background:#0f172a; object-fit:cover; }
+    .body { padding:14px; flex:1; display:flex; flex-direction:column; gap:8px; }
+    .badge { display:inline-block; font-size:0.72rem; font-weight:700; padding:3px 9px; border-radius:999px; width:fit-content; text-transform:uppercase; }
+    .scheduled { background:rgba(59,130,246,0.18); color:#93c5fd; }
+    .published { background:rgba(16,185,129,0.18); color:#6ee7b7; }
+    .failed { background:rgba(239,68,68,0.18); color:#fca5a5; }
+    .title { font-weight:700; font-size:0.98rem; }
+    .meta { color:var(--muted); font-size:0.82rem; }
+    .btn { display:inline-block; margin-top:auto; text-align:center; background:var(--accent); color:#111827; font-weight:700; font-size:0.82rem; padding:8px 12px; border-radius:8px; text-decoration:none; }
+    .empty { background:var(--card); border:1px dashed var(--border); border-radius:14px; padding:36px 20px; text-align:center; color:var(--muted); }
+  </style>
+</head>
+<body>
+  <header>
+    <div>
+      <h1>Bazaarly PK — Instagram Reels Scheduler</h1>
+      <div class="sub">@bazaarly.pk.official &middot; Direct Meta Graph API v22.0 &middot; Custom 30% OFF Thumbnails</div>
+    </div>
+    <div class="sub" id="updated">Loading queue...</div>
+  </header>
+  <section class="stats">
+    <div class="stat"><div class="label">Scheduled</div><div class="val" id="c-sched" style="color:var(--blue)">0</div></div>
+    <div class="stat"><div class="label">Published</div><div class="val" id="c-pub" style="color:var(--green)">0</div></div>
+    <div class="stat"><div class="label">Failed</div><div class="val" id="c-fail" style="color:var(--red)">0</div></div>
+    <div class="stat"><div class="label">Cadence</div><div class="val" style="color:var(--accent)">Every 2h</div></div>
+  </section>
+  <main id="list"></main>
+  <script>
+    function fmtPKT(iso) {
+      if (!iso) return '—';
+      return new Date(iso).toLocaleString('en-PK', { timeZone: 'Asia/Karachi', day: '2-digit', month: 'short', hour: '2-digit', minute: '2-digit', hour12: true }) + ' PKT';
+    }
+    fetch('queue.json?t=' + Date.now()).then(r => r.json()).then(q => {
+      const items = q.items || [];
+      document.getElementById('updated').textContent = 'Updated: ' + fmtPKT(q.updated_at);
+      document.getElementById('c-sched').textContent = items.filter(i => i.status === 'scheduled').length;
+      document.getElementById('c-pub').textContent = items.filter(i => i.status === 'published').length;
+      document.getElementById('c-fail').textContent = items.filter(i => i.status === 'failed').length;
+      const list = document.getElementById('list');
+      if (!items.length) {
+        list.innerHTML = '<div class="empty">Queue abhi khali hai. Buffer wali baaqi Reels complete hone ke baad (23 Dec, 9:00 AM PKT) naye Reels yahan schedule honge.</div>';
+        return;
+      }
+      list.className = 'grid';
+      list.innerHTML = items.map(it => `<article class="card">${it.cover_url ? `<img class="thumb" src="${it.cover_url}" alt="${it.title || ''}" />` : ''}<div class="body"><span class="badge ${it.status}">${it.status}</span><div class="title">${it.title || it.product_id}</div><div class="meta">Scheduled: ${fmtPKT(it.scheduled_at)}</div>${it.published_at ? `<div class="meta">Published: ${fmtPKT(it.published_at)}</div>` : ''}${it.error ? `<div class="meta" style="color:var(--red)">${it.error}</div>` : ''}${it.permalink ? `<a class="btn" href="${it.permalink}" target="_blank" rel="noopener">View Live Reel</a>` : ''}</div></article>`).join('');
+    }).catch(e => { document.getElementById('list').innerHTML = '<div class="empty">Error: ' + e + '</div>'; });
+  </script>
+</body>
+</html>

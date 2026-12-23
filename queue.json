@@ -2,7 +2,7 @@
   "account": "bazaarly.pk.official",
   "timezone": "Asia/Karachi",
   "interval_hours": 2,
-  "updated_at": "2026-12-23T08:50:01Z",
+  "updated_at": "2026-12-23T12:31:59Z",
   "items": [
     {
       "product_id": "bz-1784",
@@ -29,7 +29,10 @@
       "video_url": "https://github.com/mohsinatiq628-boop/bazaarly-ig-scheduler/releases/download/batch1-2026-12-23/reel_matched_bz-4318.mp4",
       "cover_url": "https://github.com/mohsinatiq628-boop/bazaarly-ig-scheduler/releases/download/batch1-2026-12-23/cover_bz-4318.jpg",
       "caption": "🔥 Naak par blackheads aur open pores se pareshan? Blackhead Remover Vacuum — gentle pore suction aur replaceable heads ke saath ghar baithe parlour-jaisi clean skin!\n\n✅ Multiple replaceable suction heads\n✅ LED display & adjustable modes\n✅ USB rechargeable, portable kit\n\n💥 Flash Deal (30% OFF): Rs. 2,999 ➜ Sirf Rs. 2,099!\n🚚 Pure Pakistan mein Cash on Delivery (COD)\n\n💬 Direct link ke liye Comment \"ORDER\" ya \"PRICE\"\n📲 WhatsApp Business: 0348-4344125\n🛒 Store: https://bazaarly-pk.vercel.app/\n\n#BazaarlyPK #BlackheadRemover #SkincarePakistan #BeautyGadgets #PakistanShopping #CashOnDelivery",
-      "status": "scheduled"
+      "status": "published",
+      "ig_media_id": "18142285294642428",
+      "permalink": "https://www.instagram.com/reel/DhSoipqB74d/",
+      "published_at": "2026-12-23T12:31:59Z"
     },
     {
       "product_id": "bz-831",

@@ -2,7 +2,7 @@
   "account": "bazaarly.pk.official",
   "timezone": "Asia/Karachi",
   "interval_hours": 2,
-  "updated_at": "2026-12-23T12:31:59Z",
+  "updated_at": "2026-12-23T12:33:52Z",
   "items": [
     {
       "product_id": "bz-1784",
@@ -44,7 +44,10 @@
       "video_url": "https://github.com/mohsinatiq628-boop/bazaarly-ig-scheduler/releases/download/batch1-2026-12-23/reel_matched_bz-831.mp4",
       "cover_url": "https://github.com/mohsinatiq628-boop/bazaarly-ig-scheduler/releases/download/batch1-2026-12-23/cover_bz-831.jpg",
       "caption": "🔥 Frizzy baal aur straightener se jalne ka dar? Electric Hair Straightener Brush — 25 ceramic heating plates aur anti-scald design se 1 hi pass mein silky straight hair!\n\n✅ 5-stage temperature control\n✅ Anti-scald safe heated comb\n✅ 5 minute mein frizz-free shine\n\n💥 Flash Deal (30% OFF): Rs. 2,427 ➜ Sirf Rs. 1,699!\n🚚 Pure Pakistan mein Cash on Delivery (COD)\n\n💬 Direct link ke liye Comment \"ORDER\" ya \"PRICE\"\n📲 WhatsApp Business: 0348-4344125\n🛒 Store: https://bazaarly-pk.vercel.app/\n\n#BazaarlyPK #HairStraightenerBrush #HairCarePakistan #BeautyTools #PakistanShopping #CashOnDelivery",
-      "status": "scheduled"
+      "status": "published",
+      "ig_media_id": "18143727922654536",
+      "permalink": "https://www.instagram.com/reel/DhSoxEIBfRd/",
+      "published_at": "2026-12-23T12:33:52Z"
     },
     {
       "product_id": "bz-912",

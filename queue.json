@@ -2,7 +2,7 @@
   "account": "bazaarly.pk.official",
   "timezone": "Asia/Karachi",
   "interval_hours": 2,
-  "updated_at": "2026-12-23T08:40:00Z",
+  "updated_at": "2026-12-23T08:50:01Z",
   "items": [
     {
       "product_id": "bz-1784",
@@ -14,7 +14,10 @@
       "video_url": "https://github.com/mohsinatiq628-boop/bazaarly-ig-scheduler/releases/download/batch1-2026-12-23/reel_matched_bz-1784.mp4",
       "cover_url": "https://github.com/mohsinatiq628-boop/bazaarly-ig-scheduler/releases/download/batch1-2026-12-23/cover_bz-1784.jpg",
       "caption": "🔥 Aam brush se daanton ka peelapan aur plaque saaf nahi hota? X-3 Sonic Electric Toothbrush — 5 smart cleaning modes aur deep sonic vibrations ke saath ghar par dentist-level safai!\n\n✅ 5 modes (White, Clean, Sensitive, Massage)\n✅ IPX7 waterproof & USB rechargeable\n✅ Masooron ki hifazat aur fresh breath\n\n💥 Flash Deal (30% OFF): Rs. 2,570 ➜ Sirf Rs. 1,799!\n🚚 Pure Pakistan mein Cash on Delivery (COD)\n\n💬 Direct link ke liye Comment \"ORDER\" ya \"PRICE\"\n📲 WhatsApp Business: 0348-4344125\n🛒 Store: https://bazaarly-pk.vercel.app/\n\n#BazaarlyPK #SonicToothbrush #OralCare #SmartGadgets #PakistanShopping #CashOnDelivery",
-      "status": "scheduled"
+      "status": "published",
+      "ig_media_id": "18130671977489485",
+      "permalink": "https://www.instagram.com/reel/DhSPKOgMD3s/",
+      "published_at": "2026-12-23T08:50:01Z"
     },
     {
       "product_id": "bz-4318",

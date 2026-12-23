@@ -2,7 +2,7 @@
   "account": "bazaarly.pk.official",
   "timezone": "Asia/Karachi",
   "interval_hours": 2,
-  "updated_at": "2026-12-23T12:33:52Z",
+  "updated_at": "2026-12-23T14:12:40Z",
   "items": [
     {
       "product_id": "bz-1784",
@@ -59,7 +59,10 @@
       "video_url": "https://github.com/mohsinatiq628-boop/bazaarly-ig-scheduler/releases/download/batch1-2026-12-23/reel_matched_bz-912.mp4",
       "cover_url": "https://github.com/mohsinatiq628-boop/bazaarly-ig-scheduler/releases/download/batch1-2026-12-23/cover_bz-912.jpg",
       "caption": "🔥 Sardiyon ke sweater aur hoodies par burr aa gaya? Rechargeable Lint Remover — sharp steel blade mesh se purane kapron ko seconds mein bilkul naya bana dein!\n\n✅ Easy-empty lint collector\n✅ Kapron ko koi nuksan nahi\n✅ USB rechargeable & portable\n\n💥 Flash Deal (30% OFF): Rs. 1,856 ➜ Sirf Rs. 1,299!\n🚚 Pure Pakistan mein Cash on Delivery (COD)\n\n💬 Direct link ke liye Comment \"ORDER\" ya \"PRICE\"\n📲 WhatsApp Business: 0348-4344125\n🛒 Store: https://bazaarly-pk.vercel.app/\n\n#BazaarlyPK #LintRemover #WinterHacks #FabricShaver #PakistanShopping #CashOnDelivery",
-      "status": "scheduled"
+      "status": "published",
+      "ig_media_id": "18199951687399335",
+      "permalink": "https://www.instagram.com/reel/DhS0Ef5g8MT/",
+      "published_at": "2026-12-23T14:12:40Z"
     },
     {
       "product_id": "bz-7050",

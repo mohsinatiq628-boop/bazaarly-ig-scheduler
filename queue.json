@@ -2,7 +2,7 @@
   "account": "bazaarly.pk.official",
   "timezone": "Asia/Karachi",
   "interval_hours": 2,
-  "updated_at": "2026-12-23T14:12:40Z",
+  "updated_at": "2026-12-23T20:08:29Z",
   "items": [
     {
       "product_id": "bz-1784",
@@ -74,7 +74,10 @@
       "video_url": "https://github.com/mohsinatiq628-boop/bazaarly-ig-scheduler/releases/download/batch1-2026-12-23/reel_matched_bz-7050.mp4",
       "cover_url": "https://github.com/mohsinatiq628-boop/bazaarly-ig-scheduler/releases/download/batch1-2026-12-23/cover_bz-7050.jpg",
       "caption": "🔥 Macharon se neend kharab aur coil ke dhuen se allergy? USB Mosquito Killer Lamp — silent UV light suction trap bina smell aur chemicals ke safe protection!\n\n✅ 360° quiet suction fan (35 dB)\n✅ USB power bank se bhi chale\n✅ Bachon ke liye 100% safe & washable tray\n\n💥 Flash Deal (30% OFF): Rs. 2,141 ➜ Sirf Rs. 1,499!\n🚚 Pure Pakistan mein Cash on Delivery (COD)\n\n💬 Direct link ke liye Comment \"ORDER\" ya \"PRICE\"\n📲 WhatsApp Business: 0348-4344125\n🛒 Store: https://bazaarly-pk.vercel.app/\n\n#BazaarlyPK #MosquitoKillerLamp #HomeGadgets #FamilyCare #PakistanShopping #CashOnDelivery",
-      "status": "scheduled"
+      "status": "published",
+      "ig_media_id": "17900392689684828",
+      "permalink": "https://www.instagram.com/reel/DhTcjsDBH5_/",
+      "published_at": "2026-12-23T20:06:23Z"
     },
     {
       "title": "Portable Mesh Nebulizer",
@@ -82,11 +85,14 @@
       "cover_url": "https://github.com/mohsinatiq628-boop/bazaarly-ig-scheduler/releases/download/batch1-2026-12-23/cover_bz-538.jpg",
       "caption": "Sardi aur khansi ka fori ilaaj ghar baithe! 💨\n\nPortable Mesh Nebulizer — 30% OFF! Sirf Rs. 1,499 (asal qeemat Rs. 2,149)\n✅ Bilkul silent — bachon ke liye perfect\n✅ Pocket size & USB/Battery powered\n✅ Fine mist jo foran aaraam de\n\nCash on Delivery poore Pakistan mein (flat Rs. 200 delivery).\nComment \"ORDER\" ya \"PRICE\" link ke liye!\nWhatsApp Business: 0348-4344125\n\n#BazaarlyPK #MeshNebulizer #PakistanShopping #CashOnDelivery #ViralGadgets",
       "scheduled_at": "2026-12-23T18:00:00Z",
-      "status": "scheduled",
+      "status": "published",
       "product_id": "bz-538",
       "scheduled_pkt": "23 Dec, 11:00 PM PKT",
       "price_pkr": 1499,
-      "original_price_pkr": 2149
+      "original_price_pkr": 2149,
+      "ig_media_id": "18131135356915774",
+      "permalink": "https://www.instagram.com/reel/DhTcuS2gpCc/",
+      "published_at": "2026-12-23T20:07:49Z"
     },
     {
       "title": "Washing Machine Cleaner Tablets",
@@ -94,11 +100,14 @@
       "cover_url": "https://github.com/mohsinatiq628-boop/bazaarly-ig-scheduler/releases/download/batch1-2026-12-23/cover_bz-4038.jpg",
       "caption": "Washing machine ki badbu aur mail aik tablet mein khatam! 🫧\n\nWashing Machine Cleaner Tablets — 30% OFF! Sirf Rs. 799 (asal qeemat Rs. 1,149)\n✅ Drum aur pipes ki deep cleaning\n✅ Badbu, fungal buildup aur slime saaf kare\n✅ Front-load aur top-load dono ke liye safe\n\nCash on Delivery poore Pakistan mein (flat Rs. 200 delivery).\nComment \"ORDER\" ya \"PRICE\" link ke liye!\nWhatsApp Business: 0348-4344125\n\n#BazaarlyPK #WashingMachineCleaner #HomeHacksPK #CashOnDelivery #ViralGadgets",
       "scheduled_at": "2026-12-23T20:00:00Z",
-      "status": "scheduled",
+      "status": "published",
       "product_id": "bz-4038",
       "scheduled_pkt": "24 Dec, 1:00 AM PKT",
       "price_pkr": 799,
-      "original_price_pkr": 1149
+      "original_price_pkr": 1149,
+      "ig_media_id": "18110887370373569",
+      "permalink": "https://www.instagram.com/reel/DhTczCoTZoi/",
+      "published_at": "2026-12-23T20:08:29Z"
     },
     {
       "title": "Mini 6-Speed Massage Gun",

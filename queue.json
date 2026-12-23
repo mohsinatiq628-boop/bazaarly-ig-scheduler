@@ -2,7 +2,7 @@
   "account": "bazaarly.pk.official",
   "timezone": "Asia/Karachi",
   "interval_hours": 2,
-  "updated_at": "2026-12-23T07:15:00Z",
+  "updated_at": "2026-12-23T08:40:00Z",
   "items": [
     {
       "product_id": "bz-1784",
@@ -65,37 +65,40 @@
       "status": "scheduled"
     },
     {
-      "id": "bz-538",
       "title": "Portable Mesh Nebulizer",
       "video_url": "https://github.com/mohsinatiq628-boop/bazaarly-ig-scheduler/releases/download/batch1-2026-12-23/bz-538.mp4",
       "cover_url": "https://github.com/mohsinatiq628-boop/bazaarly-ig-scheduler/releases/download/batch1-2026-12-23/cover_bz-538.jpg",
-      "caption": "Portable Mesh Nebulizer — 30% OFF! Limited stock 📦\n\nCash on Delivery all over Pakistan (Rs. 200 flat delivery).\nComment \"ORDER\" ya \"PRICE\" link ke liye!\nWhatsApp Business: 0348-4344125\n\n#BazaarlyPK #PakistanShopping #CashOnDelivery #ViralGadgets",
+      "caption": "Sardi aur khansi ka fori ilaaj ghar baithe! 💨\n\nPortable Mesh Nebulizer — 30% OFF! Sirf Rs. 1,499 (asal qeemat Rs. 2,149)\n✅ Bilkul silent — bachon ke liye perfect\n✅ Pocket size & USB/Battery powered\n✅ Fine mist jo foran aaraam de\n\nCash on Delivery poore Pakistan mein (flat Rs. 200 delivery).\nComment \"ORDER\" ya \"PRICE\" link ke liye!\nWhatsApp Business: 0348-4344125\n\n#BazaarlyPK #MeshNebulizer #PakistanShopping #CashOnDelivery #ViralGadgets",
       "scheduled_at": "2026-12-23T18:00:00Z",
-      "status": "pending",
+      "status": "scheduled",
       "product_id": "bz-538",
-      "scheduled_pkt": "23 Dec, 11:00 PM PKT"
+      "scheduled_pkt": "23 Dec, 11:00 PM PKT",
+      "price_pkr": 1499,
+      "original_price_pkr": 2149
     },
     {
-      "id": "bz-4038",
       "title": "Washing Machine Cleaner Tablets",
       "video_url": "https://github.com/mohsinatiq628-boop/bazaarly-ig-scheduler/releases/download/batch1-2026-12-23/bz-4038.mp4",
       "cover_url": "https://github.com/mohsinatiq628-boop/bazaarly-ig-scheduler/releases/download/batch1-2026-12-23/cover_bz-4038.jpg",
-      "caption": "Washing Machine Cleaner Tablets — 30% OFF! Limited stock 📦\n\nCash on Delivery all over Pakistan (Rs. 200 flat delivery).\nComment \"ORDER\" ya \"PRICE\" link ke liye!\nWhatsApp Business: 0348-4344125\n\n#BazaarlyPK #PakistanShopping #CashOnDelivery #ViralGadgets",
+      "caption": "Washing machine ki badbu aur mail aik tablet mein khatam! 🫧\n\nWashing Machine Cleaner Tablets — 30% OFF! Sirf Rs. 799 (asal qeemat Rs. 1,149)\n✅ Drum aur pipes ki deep cleaning\n✅ Badbu, fungal buildup aur slime saaf kare\n✅ Front-load aur top-load dono ke liye safe\n\nCash on Delivery poore Pakistan mein (flat Rs. 200 delivery).\nComment \"ORDER\" ya \"PRICE\" link ke liye!\nWhatsApp Business: 0348-4344125\n\n#BazaarlyPK #WashingMachineCleaner #HomeHacksPK #CashOnDelivery #ViralGadgets",
       "scheduled_at": "2026-12-23T20:00:00Z",
-      "status": "pending",
+      "status": "scheduled",
       "product_id": "bz-4038",
-      "scheduled_pkt": "24 Dec, 1:00 AM PKT"
+      "scheduled_pkt": "24 Dec, 1:00 AM PKT",
+      "price_pkr": 799,
+      "original_price_pkr": 1149
     },
     {
-      "id": "bz-7844",
       "title": "Mini 6-Speed Massage Gun",
       "video_url": "https://github.com/mohsinatiq628-boop/bazaarly-ig-scheduler/releases/download/batch1-2026-12-23/bz-7844.mp4",
       "cover_url": "https://github.com/mohsinatiq628-boop/bazaarly-ig-scheduler/releases/download/batch1-2026-12-23/cover_bz-7844.jpg",
-      "caption": "Mini 6-Speed Massage Gun — 30% OFF! Limited stock 📦\n\nCash on Delivery all over Pakistan (Rs. 200 flat delivery).\nComment \"ORDER\" ya \"PRICE\" link ke liye!\nWhatsApp Business: 0348-4344125\n\n#BazaarlyPK #PakistanShopping #CashOnDelivery #ViralGadgets",
+      "caption": "Gardan, kamar aur gym soreness ka instant relief! 💪\n\nMini 6-Speed Massage Gun — 30% OFF! Sirf Rs. 2,499 (asal qeemat Rs. 3,569)\n✅ 6 speed levels + 4 interchangeable heads\n✅ Rechargeable & compact — kahin bhi le jayein\n✅ Deep tissue muscle relaxation minutes mein\n\nCash on Delivery poore Pakistan mein (flat Rs. 200 delivery).\nComment \"ORDER\" ya \"PRICE\" link ke liye!\nWhatsApp Business: 0348-4344125\n\n#BazaarlyPK #MassageGun #FitnessPakistan #CashOnDelivery #ViralGadgets",
       "scheduled_at": "2026-12-23T22:00:00Z",
-      "status": "pending",
+      "status": "scheduled",
       "product_id": "bz-7844",
-      "scheduled_pkt": "24 Dec, 3:00 AM PKT"
+      "scheduled_pkt": "24 Dec, 3:00 AM PKT",
+      "price_pkr": 2499,
+      "original_price_pkr": 3569
     }
   ]
 }

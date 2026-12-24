@@ -2,7 +2,7 @@
   "account": "bazaarly.pk.official",
   "timezone": "Asia/Karachi",
   "interval_hours": 2,
-  "updated_at": "2026-12-24T00:40:25Z",
+  "updated_at": "2026-12-24T02:49:53Z",
   "items": [
     {
       "product_id": "bz-1784",
@@ -146,8 +146,11 @@
       "scheduled_at": "2026-12-24T02:00:00Z",
       "scheduled_pkt": "24 Dec, 7:00 AM PKT",
       "caption": "Electric Lunch Box Food Warmer for Office & Travel – Portable Heated Tiffin Box with Stainless Steel Food Container, Leak Proof Lunch Carrier, Electric Food Heating Lunch Box for Men & Women\n\n🔥 30% OFF — Sirf Rs. 2299 (Pehle Rs. 3300)\n🚚 Cash on Delivery Pooray Pakistan Mein\n✅ Open Parcel Check Policy\n\nComment \"ORDER\" ya \"PRICE\" — direct link DM mein mil jayega!\n📲 WhatsApp Business: 0348-4344125\n🌐 https://bazaarly-pk.vercel.app\n\n#BazaarlyPK #PakistanShopping #CashOnDelivery #ViralGadgets #HomeHacksPK",
-      "status": "scheduled",
-      "source": "local_exact_match_reel"
+      "status": "published",
+      "source": "local_exact_match_reel",
+      "ig_media_id": "18085391369400823",
+      "permalink": "https://www.instagram.com/reel/DhUKvWmhcAb/",
+      "published_at": "2026-12-24T02:49:53Z"
     },
     {
       "product_id": "bz-3520",

@@ -2,7 +2,7 @@
   "account": "bazaarly.pk.official",
   "timezone": "Asia/Karachi",
   "interval_hours": 2,
-  "updated_at": "2026-12-23T20:08:29Z",
+  "updated_at": "2026-12-24T00:40:25Z",
   "items": [
     {
       "product_id": "bz-1784",
@@ -115,11 +115,14 @@
       "cover_url": "https://github.com/mohsinatiq628-boop/bazaarly-ig-scheduler/releases/download/batch1-2026-12-23/cover_bz-7844.jpg",
       "caption": "Gardan, kamar aur gym soreness ka instant relief! 💪\n\nMini 6-Speed Massage Gun — 30% OFF! Sirf Rs. 2,499 (asal qeemat Rs. 3,569)\n✅ 6 speed levels + 4 interchangeable heads\n✅ Rechargeable & compact — kahin bhi le jayein\n✅ Deep tissue muscle relaxation minutes mein\n\nCash on Delivery poore Pakistan mein (flat Rs. 200 delivery).\nComment \"ORDER\" ya \"PRICE\" link ke liye!\nWhatsApp Business: 0348-4344125\n\n#BazaarlyPK #MassageGun #FitnessPakistan #CashOnDelivery #ViralGadgets",
       "scheduled_at": "2026-12-23T22:00:00Z",
-      "status": "scheduled",
+      "status": "published",
       "product_id": "bz-7844",
       "scheduled_pkt": "24 Dec, 3:00 AM PKT",
       "price_pkr": 2499,
-      "original_price_pkr": 3569
+      "original_price_pkr": 3569,
+      "ig_media_id": "18109038128420827",
+      "permalink": "https://www.instagram.com/reel/DhT71ZutscX/",
+      "published_at": "2026-12-24T00:39:42Z"
     },
     {
       "product_id": "bz-4053",
@@ -129,8 +132,11 @@
       "scheduled_at": "2026-12-24T00:00:00Z",
       "scheduled_pkt": "24 Dec, 5:00 AM PKT",
       "caption": "Electric Instant Water Heater Tap\n\n🔥 30% OFF — Sirf Rs. 3999 (Pehle Rs. 5700)\n🚚 Cash on Delivery Pooray Pakistan Mein\n✅ Open Parcel Check Policy\n\nComment \"ORDER\" ya \"PRICE\" — direct link DM mein mil jayega!\n📲 WhatsApp Business: 0348-4344125\n🌐 https://bazaarly-pk.vercel.app\n\n#BazaarlyPK #PakistanShopping #CashOnDelivery #ViralGadgets #HomeHacksPK",
-      "status": "scheduled",
-      "source": "local_exact_match_reel"
+      "status": "published",
+      "source": "local_exact_match_reel",
+      "ig_media_id": "17895804585687776",
+      "permalink": "https://www.instagram.com/reel/DhT76Q1B2mK/",
+      "published_at": "2026-12-24T00:40:25Z"
     },
     {
       "product_id": "bz-6130",

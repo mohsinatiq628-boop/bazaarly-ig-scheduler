@@ -2,7 +2,7 @@
   "account": "bazaarly.pk.official",
   "timezone": "Asia/Karachi",
   "interval_hours": 2,
-  "updated_at": "2026-12-24T07:05:10Z",
+  "updated_at": "2026-12-24T15:01:23Z",
   "items": [
     {
       "product_id": "bz-1784",
@@ -188,8 +188,11 @@
       "scheduled_at": "2026-12-24T08:00:00Z",
       "scheduled_pkt": "24 Dec, 1:00 PM PKT",
       "caption": "Electric Arc Lighter - USB Rechargeable Windproof Lighter\n\n🔥 30% OFF — Sirf Rs. 699 (Pehle Rs. 1000)\n🚚 Cash on Delivery Pooray Pakistan Mein\n✅ Open Parcel Check Policy\n\nComment \"ORDER\" ya \"PRICE\" — direct link DM mein mil jayega!\n📲 WhatsApp Business: 0348-4344125\n🌐 https://bazaarly-pk.vercel.app\n\n#BazaarlyPK #PakistanShopping #CashOnDelivery #ViralGadgets #HomeHacksPK",
-      "status": "scheduled",
-      "source": "local_exact_match_reel"
+      "status": "published",
+      "source": "local_exact_match_reel",
+      "ig_media_id": "18122054255521822",
+      "permalink": "https://www.instagram.com/reel/DhVeY0bhy5V/",
+      "published_at": "2026-12-24T15:00:52Z"
     },
     {
       "product_id": "bz-7697",
@@ -199,8 +202,11 @@
       "scheduled_at": "2026-12-24T10:00:00Z",
       "scheduled_pkt": "24 Dec, 3:00 PM PKT",
       "caption": "Portable Mini Humidifier with Night Light - Random Color\n\n🔥 30% OFF — Sirf Rs. 899 (Pehle Rs. 1300)\n🚚 Cash on Delivery Pooray Pakistan Mein\n✅ Open Parcel Check Policy\n\nComment \"ORDER\" ya \"PRICE\" — direct link DM mein mil jayega!\n📲 WhatsApp Business: 0348-4344125\n🌐 https://bazaarly-pk.vercel.app\n\n#BazaarlyPK #PakistanShopping #CashOnDelivery #ViralGadgets #HomeHacksPK",
-      "status": "scheduled",
-      "source": "local_exact_match_reel"
+      "status": "published",
+      "source": "local_exact_match_reel",
+      "ig_media_id": "18064401704557923",
+      "permalink": "https://www.instagram.com/reel/DhVedTgBRHv/",
+      "published_at": "2026-12-24T15:01:23Z"
     }
   ]
 }

@@ -2,7 +2,7 @@
   "account": "bazaarly.pk.official",
   "timezone": "Asia/Karachi",
   "interval_hours": 2,
-  "updated_at": "2026-12-25T12:53:54Z",
+  "updated_at": "2026-12-25T15:29:28Z",
   "items": [
     {
       "product_id": "bz-1784",
@@ -248,7 +248,10 @@
       "caption": "🔥 Electric Foot Scrubber for Daily Use in Pakistan — ab Bazaarly PK par dastiyab!\n💸 Special Price: Rs. 1499 (COD Available!)\n\n📦 Order karne ke liye comment mein \"ORDER\" ya \"PRICE\" likhein — hum direct link DM kar denge!\n📲 WhatsApp Business: 0348-4344125\n🌐 https://bazaarly-pk.vercel.app/\n\n#BazaarlyPK #PakistanShopping #ViralGadgets #CODPakistan #OnlineShoppingPakistan",
       "scheduled_at": "2026-12-25T14:00:00Z",
       "scheduled_pkt": "25 Dec, 07:00 PM PKT",
-      "status": "scheduled"
+      "status": "published",
+      "ig_media_id": "18117723038268679",
+      "permalink": "https://www.instagram.com/reel/DhYGemixUUT/",
+      "published_at": "2026-12-25T15:29:28Z"
     },
     {
       "id": "bz-7365",

@@ -2,7 +2,7 @@
   "account": "bazaarly.pk.official",
   "timezone": "Asia/Karachi",
   "interval_hours": 2,
-  "updated_at": "2026-12-24T15:01:23Z",
+  "updated_at": "2026-12-25T07:59:58Z",
   "items": [
     {
       "product_id": "bz-1784",
@@ -207,6 +207,54 @@
       "ig_media_id": "18064401704557923",
       "permalink": "https://www.instagram.com/reel/DhVedTgBRHv/",
       "published_at": "2026-12-24T15:01:23Z"
+    },
+    {
+      "id": "bz-900",
+      "product_id": "bz-900",
+      "title": "Portable Neck Fan USB Rechargeable",
+      "price_pkr": 1199,
+      "original_price_pkr": "",
+      "video_url": "https://github.com/mohsinatiq628-boop/bazaarly-ig-scheduler/releases/download/reels-batch3/reel_matched_bz-900.mp4",
+      "caption": "🔥 Portable Neck Fan USB Rechargeable — ab Bazaarly PK par dastiyab!\n💸 Special Price: Rs. 1199 (COD Available!)\n\n📦 Order karne ke liye comment mein \"ORDER\" ya \"PRICE\" likhein — hum direct link DM kar denge!\n📲 WhatsApp Business: 0348-4344125\n🌐 https://bazaarly-pk.vercel.app/\n\n#BazaarlyPK #PakistanShopping #ViralGadgets #CODPakistan #OnlineShoppingPakistan",
+      "scheduled_at": "2026-12-25T10:00:00Z",
+      "scheduled_pkt": "25 Dec, 03:00 PM PKT",
+      "status": "scheduled"
+    },
+    {
+      "id": "bz-547",
+      "product_id": "bz-547",
+      "title": "Imported MediPlus Posture Corrector",
+      "price_pkr": 1599,
+      "original_price_pkr": "",
+      "video_url": "https://github.com/mohsinatiq628-boop/bazaarly-ig-scheduler/releases/download/reels-batch3/reel_matched_bz-547.mp4",
+      "caption": "🔥 Imported MediPlus Posture Corrector — ab Bazaarly PK par dastiyab!\n💸 Special Price: Rs. 1599 (COD Available!)\n\n📦 Order karne ke liye comment mein \"ORDER\" ya \"PRICE\" likhein — hum direct link DM kar denge!\n📲 WhatsApp Business: 0348-4344125\n🌐 https://bazaarly-pk.vercel.app/\n\n#BazaarlyPK #PakistanShopping #ViralGadgets #CODPakistan #OnlineShoppingPakistan",
+      "scheduled_at": "2026-12-25T12:00:00Z",
+      "scheduled_pkt": "25 Dec, 05:00 PM PKT",
+      "status": "scheduled"
+    },
+    {
+      "id": "bz-5029",
+      "product_id": "bz-5029",
+      "title": "Electric Foot Scrubber for Daily Use in Pakistan",
+      "price_pkr": 1499,
+      "original_price_pkr": "",
+      "video_url": "https://github.com/mohsinatiq628-boop/bazaarly-ig-scheduler/releases/download/reels-batch3/reel_matched_bz-5029.mp4",
+      "caption": "🔥 Electric Foot Scrubber for Daily Use in Pakistan — ab Bazaarly PK par dastiyab!\n💸 Special Price: Rs. 1499 (COD Available!)\n\n📦 Order karne ke liye comment mein \"ORDER\" ya \"PRICE\" likhein — hum direct link DM kar denge!\n📲 WhatsApp Business: 0348-4344125\n🌐 https://bazaarly-pk.vercel.app/\n\n#BazaarlyPK #PakistanShopping #ViralGadgets #CODPakistan #OnlineShoppingPakistan",
+      "scheduled_at": "2026-12-25T14:00:00Z",
+      "scheduled_pkt": "25 Dec, 07:00 PM PKT",
+      "status": "scheduled"
+    },
+    {
+      "id": "bz-7365",
+      "product_id": "bz-7365",
+      "title": "EMS Butterfly Massager Black Portable Rechargeable",
+      "price_pkr": 899,
+      "original_price_pkr": "",
+      "video_url": "https://github.com/mohsinatiq628-boop/bazaarly-ig-scheduler/releases/download/reels-batch3/reel_matched_bz-7365.mp4",
+      "caption": "🔥 EMS Butterfly Massager Black Portable Rechargeable — ab Bazaarly PK par dastiyab!\n💸 Special Price: Rs. 899 (COD Available!)\n\n📦 Order karne ke liye comment mein \"ORDER\" ya \"PRICE\" likhein — hum direct link DM kar denge!\n📲 WhatsApp Business: 0348-4344125\n🌐 https://bazaarly-pk.vercel.app/\n\n#BazaarlyPK #PakistanShopping #ViralGadgets #CODPakistan #OnlineShoppingPakistan",
+      "scheduled_at": "2026-12-25T16:00:00Z",
+      "scheduled_pkt": "25 Dec, 09:00 PM PKT",
+      "status": "scheduled"
     }
   ]
 }

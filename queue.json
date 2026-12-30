@@ -2,7 +2,7 @@
   "account": "bazaarly.pk.official",
   "timezone": "Asia/Karachi",
   "interval_hours": 2,
-  "updated_at": "2026-12-28T07:46:02Z",
+  "updated_at": "2026-12-30T19:05:04Z",
   "items": [
     {
       "product_id": "bz-1784",
@@ -452,7 +452,10 @@
       "video_url": "https://github.com/mohsinatiq628-boop/bazaarly-ig-scheduler/releases/download/reels-batch5/reel_batch5_bz-10038.mp4",
       "cover_url": "https://github.com/mohsinatiq628-boop/bazaarly-ig-scheduler/releases/download/reels-batch5/cover_bz-10038.jpg",
       "caption": "🔥 Rechargeable Lint Remover — ab Bazaarly PK par FLAT 30% OFF!\n💸 Special Price: Rs. 1,099 (Pehle Rs. 1,570)\n🚚 Cash on Delivery poore Pakistan mein!\n👇 Order ke liye neeche COMMENT \"ORDER\" likhein ya WhatsApp karein: 0348-4344125\n🛒 Store: https://bazaarly-pk.vercel.app/\n#BazaarlyPK #PakistanShopping #ViralGadgets #CashOnDelivery #OnlineShoppingPakistan #SmartGadgets",
-      "status": "scheduled"
+      "status": "published",
+      "ig_media_id": "17996835657081083",
+      "permalink": "https://www.instagram.com/reel/DhlXG8fxKVZ/",
+      "published_at": "2026-12-30T19:05:04Z"
     },
     {
       "id": "bz-12129",

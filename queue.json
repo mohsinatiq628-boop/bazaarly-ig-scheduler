@@ -2,7 +2,7 @@
   "account": "bazaarly.pk.official",
   "timezone": "Asia/Karachi",
   "interval_hours": 2,
-  "updated_at": "2026-12-31T00:37:33Z",
+  "updated_at": "2026-12-31T07:46:01Z",
   "items": [
     {
       "product_id": "bz-1784",
@@ -516,7 +516,10 @@
       "video_url": "https://github.com/mohsinatiq628-boop/bazaarly-ig-scheduler/releases/download/reels-batch5/reel_batch5_bz-12696.mp4",
       "cover_url": "https://github.com/mohsinatiq628-boop/bazaarly-ig-scheduler/releases/download/reels-batch5/cover_bz-12696.jpg",
       "caption": "🔥 Wireless EMS Mini Massager — ab Bazaarly PK par FLAT 30% OFF!\n💸 Special Price: Rs. 599 (Pehle Rs. 860)\n🚚 Cash on Delivery poore Pakistan mein!\n👇 Order ke liye neeche COMMENT \"ORDER\" likhein ya WhatsApp karein: 0348-4344125\n🛒 Store: https://bazaarly-pk.vercel.app/\n#BazaarlyPK #PakistanShopping #ViralGadgets #CashOnDelivery #OnlineShoppingPakistan #SmartGadgets",
-      "status": "scheduled"
+      "status": "published",
+      "ig_media_id": "17965687557257815",
+      "permalink": "https://www.instagram.com/reel/Dhmt3hJvcYo/",
+      "published_at": "2026-12-31T07:43:10Z"
     },
     {
       "id": "bz-11892",
@@ -529,7 +532,10 @@
       "video_url": "https://github.com/mohsinatiq628-boop/bazaarly-ig-scheduler/releases/download/reels-batch5/reel_batch5_bz-11892.mp4",
       "cover_url": "https://github.com/mohsinatiq628-boop/bazaarly-ig-scheduler/releases/download/reels-batch5/cover_bz-11892.jpg",
       "caption": "🔥 Portable Mini Juicer Blender — ab Bazaarly PK par FLAT 30% OFF!\n💸 Special Price: Rs. 1,399 (Pehle Rs. 2,000)\n🚚 Cash on Delivery poore Pakistan mein!\n👇 Order ke liye neeche COMMENT \"ORDER\" likhein ya WhatsApp karein: 0348-4344125\n🛒 Store: https://bazaarly-pk.vercel.app/\n#BazaarlyPK #PakistanShopping #ViralGadgets #CashOnDelivery #OnlineShoppingPakistan #SmartGadgets",
-      "status": "scheduled"
+      "status": "published",
+      "ig_media_id": "18132169727312986",
+      "permalink": "https://www.instagram.com/reel/DhmuCLsztF7/",
+      "published_at": "2026-12-31T07:44:42Z"
     },
     {
       "id": "bz-10092",
@@ -542,7 +548,10 @@
       "video_url": "https://github.com/mohsinatiq628-boop/bazaarly-ig-scheduler/releases/download/reels-batch5/reel_batch5_bz-10092.mp4",
       "cover_url": "https://github.com/mohsinatiq628-boop/bazaarly-ig-scheduler/releases/download/reels-batch5/cover_bz-10092.jpg",
       "caption": "🔥 Mini Foldable Desktop Mop — ab Bazaarly PK par FLAT 30% OFF!\n💸 Special Price: Rs. 599 (Pehle Rs. 860)\n🚚 Cash on Delivery poore Pakistan mein!\n👇 Order ke liye neeche COMMENT \"ORDER\" likhein ya WhatsApp karein: 0348-4344125\n🛒 Store: https://bazaarly-pk.vercel.app/\n#BazaarlyPK #PakistanShopping #ViralGadgets #CashOnDelivery #OnlineShoppingPakistan #SmartGadgets",
-      "status": "scheduled"
+      "status": "published",
+      "ig_media_id": "18103651703403269",
+      "permalink": "https://www.instagram.com/reel/DhmuHd6iTbI/",
+      "published_at": "2026-12-31T07:45:25Z"
     },
     {
       "id": "bz-898",
@@ -555,7 +564,10 @@
       "video_url": "https://github.com/mohsinatiq628-boop/bazaarly-ig-scheduler/releases/download/reels-batch5/reel_batch5_bz-898.mp4",
       "cover_url": "https://github.com/mohsinatiq628-boop/bazaarly-ig-scheduler/releases/download/reels-batch5/cover_bz-898.jpg",
       "caption": "🔥 Mini Jet Fan Turbo Blower — ab Bazaarly PK par FLAT 30% OFF!\n💸 Special Price: Rs. 3,199 (Pehle Rs. 4,570)\n🚚 Cash on Delivery poore Pakistan mein!\n👇 Order ke liye neeche COMMENT \"ORDER\" likhein ya WhatsApp karein: 0348-4344125\n🛒 Store: https://bazaarly-pk.vercel.app/\n#BazaarlyPK #PakistanShopping #ViralGadgets #CashOnDelivery #OnlineShoppingPakistan #SmartGadgets",
-      "status": "scheduled"
+      "status": "published",
+      "ig_media_id": "18007006752023128",
+      "permalink": "https://www.instagram.com/reel/DhmuMW4TV7-/",
+      "published_at": "2026-12-31T07:46:01Z"
     }
   ]
 }

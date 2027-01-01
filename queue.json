@@ -2,7 +2,7 @@
   "account": "bazaarly.pk.official",
   "timezone": "Asia/Karachi",
   "interval_hours": 2,
-  "updated_at": "2027-01-01T02:29:41Z",
+  "updated_at": "2027-01-01T10:07:46Z",
   "items": [
     {
       "product_id": "bz-1784",
@@ -676,7 +676,10 @@
       "video_url": "https://github.com/mohsinatiq628-boop/bazaarly-ig-scheduler/releases/download/reels-batch6/reel_batch6_bz-13189.mp4",
       "cover_url": "https://github.com/mohsinatiq628-boop/bazaarly-ig-scheduler/releases/download/reels-batch6/cover_bz-13189.jpg",
       "caption": "🔥 Touch Electric Water Pump — ab Bazaarly PK par FLAT 30% OFF!\n💸 Special Price: Rs. 1,199 (Pehle Rs. 1,713)\n🚚 Cash on Delivery poore Pakistan mein!\n👇 Order ke liye neeche COMMENT \"ORDER\" likhein ya WhatsApp karein: 0348-4344125\n🛒 Store: https://bazaarly-pk.vercel.app/\n#BazaarlyPK #PakistanShopping #ViralGadgets #CashOnDelivery #OnlineShoppingPakistan #SmartGadgets",
-      "status": "scheduled"
+      "status": "published",
+      "ig_media_id": "18382242796210076",
+      "permalink": "https://www.instagram.com/reel/DhpjIxJRdyK/",
+      "published_at": "2027-01-01T10:07:07Z"
     },
     {
       "id": "bz-5153",
@@ -689,7 +692,10 @@
       "video_url": "https://github.com/mohsinatiq628-boop/bazaarly-ig-scheduler/releases/download/reels-batch6/reel_batch6_bz-5153.mp4",
       "cover_url": "https://github.com/mohsinatiq628-boop/bazaarly-ig-scheduler/releases/download/reels-batch6/cover_bz-5153.jpg",
       "caption": "🔥 Digital Kitchen Scale 1-10kg — ab Bazaarly PK par FLAT 30% OFF!\n💸 Special Price: Rs. 1,399 (Pehle Rs. 1,999)\n🚚 Cash on Delivery poore Pakistan mein!\n👇 Order ke liye neeche COMMENT \"ORDER\" likhein ya WhatsApp karein: 0348-4344125\n🛒 Store: https://bazaarly-pk.vercel.app/\n#BazaarlyPK #PakistanShopping #ViralGadgets #CashOnDelivery #OnlineShoppingPakistan #SmartGadgets",
-      "status": "scheduled"
+      "status": "published",
+      "ig_media_id": "18090493250708151",
+      "permalink": "https://www.instagram.com/reel/DhpjNPLBIH7/",
+      "published_at": "2027-01-01T10:07:46Z"
     }
   ]
 }

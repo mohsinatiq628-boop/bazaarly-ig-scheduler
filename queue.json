@@ -2,7 +2,7 @@
   "account": "bazaarly.pk.official",
   "timezone": "Asia/Karachi",
   "interval_hours": 2,
-  "updated_at": "2026-12-31T21:52:08Z",
+  "updated_at": "2027-01-01T02:29:41Z",
   "items": [
     {
       "product_id": "bz-1784",
@@ -644,7 +644,10 @@
       "video_url": "https://github.com/mohsinatiq628-boop/bazaarly-ig-scheduler/releases/download/reels-batch6/reel_batch6_bz-11588.mp4",
       "cover_url": "https://github.com/mohsinatiq628-boop/bazaarly-ig-scheduler/releases/download/reels-batch6/cover_bz-11588.jpg",
       "caption": "🔥 Posture Corrector Back Support Belt — ab Bazaarly PK par FLAT 30% OFF!\n💸 Special Price: Rs. 1,099 (Pehle Rs. 1,570)\n🚚 Cash on Delivery poore Pakistan mein!\n👇 Order ke liye neeche COMMENT \"ORDER\" likhein ya WhatsApp karein: 0348-4344125\n🛒 Store: https://bazaarly-pk.vercel.app/\n#BazaarlyPK #PakistanShopping #ViralGadgets #CashOnDelivery #OnlineShoppingPakistan #SmartGadgets",
-      "status": "scheduled"
+      "status": "published",
+      "ig_media_id": "18084468785437408",
+      "permalink": "https://www.instagram.com/reel/DhoutNWhGvw/",
+      "published_at": "2027-01-01T02:29:01Z"
     },
     {
       "id": "bz-10761",
@@ -657,7 +660,10 @@
       "video_url": "https://github.com/mohsinatiq628-boop/bazaarly-ig-scheduler/releases/download/reels-batch6/reel_batch6_bz-10761.mp4",
       "cover_url": "https://github.com/mohsinatiq628-boop/bazaarly-ig-scheduler/releases/download/reels-batch6/cover_bz-10761.jpg",
       "caption": "🔥 Mini Electric Hot Water Bag Pad — ab Bazaarly PK par FLAT 30% OFF!\n💸 Special Price: Rs. 599 (Pehle Rs. 856)\n🚚 Cash on Delivery poore Pakistan mein!\n👇 Order ke liye neeche COMMENT \"ORDER\" likhein ya WhatsApp karein: 0348-4344125\n🛒 Store: https://bazaarly-pk.vercel.app/\n#BazaarlyPK #PakistanShopping #ViralGadgets #CashOnDelivery #OnlineShoppingPakistan #SmartGadgets",
-      "status": "scheduled"
+      "status": "published",
+      "ig_media_id": "18129179896948675",
+      "permalink": "https://www.instagram.com/reel/DhouyDkhc55/",
+      "published_at": "2027-01-01T02:29:41Z"
     },
     {
       "id": "bz-13189",
